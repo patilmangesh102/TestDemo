@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|d:\\05-may-2026 asp.netcore-project\\dbapi\\dbapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|solutionrelative:dbapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|d:\\05-may-2026 asp.netcore-project\\dbapi\\dbapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|solutionrelative:dbapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|d:\\05-may-2026 asp.netcore-project\\dbapi\\dbapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|solutionrelative:dbapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|d:\\05-may-2026 asp.netcore-project\\dbapi\\dbapi\\models\\apdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E76879E-4258-422A-9362-3E1DA8C7C908}|DBAPI\\DBAPI.csproj|solutionrelative:dbapi\\models\\apdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DBAPI\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 25,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "DBAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "DBAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAE4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T10:09:57.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "APDBContext.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Models\\APDBContext.cs",
+              "RelativeDocumentMoniker": "DBAPI\\Models\\APDBContext.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Models\\APDBContext.cs",
+              "RelativeToolTip": "DBAPI\\Models\\APDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T10:02:40.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "DBAPI\\Models\\Order.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Models\\Order.cs",
+              "RelativeToolTip": "DBAPI\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T09:59:46.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Program.cs",
+              "RelativeDocumentMoniker": "DBAPI\\Program.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\Program.cs",
+              "RelativeToolTip": "DBAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T09:55:06.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "DBAPI\\appsettings.json",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\DBAPI\\DBAPI\\appsettings.json",
+              "RelativeToolTip": "DBAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T09:53:17.942Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
